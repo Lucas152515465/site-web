@@ -1,0 +1,5 @@
+# Moteurs de recherche et assistants IA autorisés
+User-agent: *
+Allow: /
+
+Sitemap: https://lucasclergue.fr/sitemap.xml
