@@ -1,0 +1,5 @@
+# Moteurs de recherche et assistants IA autorisés
+User-agent: *
+Allow: /
+
+Sitemap: https://lucas-clergue21233.netlify.app/sitemap.xml
